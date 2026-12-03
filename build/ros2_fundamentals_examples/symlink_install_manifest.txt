@@ -2,6 +2,7 @@
 /home/spotless/ros2_ws2/install/ros2_fundamentals_examples/lib/ros2_fundamentals_examples/py_minimal_subscriber.py
 /home/spotless/ros2_ws2/install/ros2_fundamentals_examples/lib/ros2_fundamentals_examples/py_minimal_service_server.py
 /home/spotless/ros2_ws2/install/ros2_fundamentals_examples/lib/ros2_fundamentals_examples/py_minimal_service_client.py
+/home/spotless/ros2_ws2/install/ros2_fundamentals_examples/share/ros2_fundamentals_examples/launch/publisher_subscriber.launch.py
 /home/spotless/ros2_ws2/install/ros2_fundamentals_examples/share/ament_index/resource_index/package_run_dependencies/ros2_fundamentals_examples
 /home/spotless/ros2_ws2/install/ros2_fundamentals_examples/share/ament_index/resource_index/parent_prefix_path/ros2_fundamentals_examples
 /home/spotless/ros2_ws2/install/ros2_fundamentals_examples/share/ros2_fundamentals_examples/environment/ament_prefix_path.sh

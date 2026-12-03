@@ -318,6 +318,9 @@ message(STATUS "Execute custom install script")
 # install(PROGRAMS "scripts/py_minimal_publisher.py" "scripts/py_minimal_subscriber.py" "scripts/py_minimal_service_server.py" "scripts/py_minimal_service_client.py" "DESTINATION" "lib/ros2_fundamentals_examples")
 ament_cmake_symlink_install_programs("/home/spotless/ros2_ws2/src/ros2_fundamentals_examples" PROGRAMS "scripts/py_minimal_publisher.py" "scripts/py_minimal_subscriber.py" "scripts/py_minimal_service_server.py" "scripts/py_minimal_service_client.py" "DESTINATION" "lib/ros2_fundamentals_examples")
 
+# install(DIRECTORY "launch/" "DESTINATION" "share/ros2_fundamentals_examples/launch")
+ament_cmake_symlink_install_directory("/home/spotless/ros2_ws2/src/ros2_fundamentals_examples" DIRECTORY "launch/" "DESTINATION" "share/ros2_fundamentals_examples/launch")
+
 # install(FILES "/home/spotless/ros2_ws2/build/ros2_fundamentals_examples/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/ros2_fundamentals_examples" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")
 ament_cmake_symlink_install_files("/home/spotless/ros2_ws2/src/ros2_fundamentals_examples" FILES "/home/spotless/ros2_ws2/build/ros2_fundamentals_examples/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/ros2_fundamentals_examples" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")
 
