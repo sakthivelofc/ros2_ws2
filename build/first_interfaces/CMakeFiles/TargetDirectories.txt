@@ -10,7 +10,7 @@
 /home/spotless/ros2_ws2/build/first_interfaces/CMakeFiles/first_interfaces__rosidl_typesupport_fastrtps_cpp.dir
 /home/spotless/ros2_ws2/build/first_interfaces/CMakeFiles/first_interfaces__rosidl_typesupport_introspection_cpp.dir
 /home/spotless/ros2_ws2/build/first_interfaces/CMakeFiles/first_interfaces__rosidl_typesupport_cpp.dir
-/home/spotless/ros2_ws2/build/first_interfaces/CMakeFiles/ament_cmake_python_symlink_first_interfaces.dir
+/home/spotless/ros2_ws2/build/first_interfaces/CMakeFiles/ament_cmake_python_copy_first_interfaces.dir
 /home/spotless/ros2_ws2/build/first_interfaces/CMakeFiles/ament_cmake_python_build_first_interfaces_egg.dir
 /home/spotless/ros2_ws2/build/first_interfaces/CMakeFiles/first_interfaces__rosidl_generator_py.dir
 /home/spotless/ros2_ws2/build/first_interfaces/CMakeFiles/first_interfaces_s__rosidl_typesupport_fastrtps_c.dir

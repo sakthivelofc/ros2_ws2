@@ -4,10 +4,10 @@
 
 #include <string.h>
 
-#include "first_interfaces/srv/detail/add_two_numbers__functions.h"
-#include "first_interfaces/srv/detail/add_two_numbers__type_support.h"
 #include "rosidl_typesupport_interface/macros.h"
+#include "first_interfaces/srv/detail/add_two_numbers__functions.h"
 #include "first_interfaces/srv/detail/add_two_numbers__struct.h"
+#include "first_interfaces/srv/detail/add_two_numbers__type_support.h"
 
 #ifdef __cplusplus
 extern "C"
