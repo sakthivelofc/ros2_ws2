@@ -58,8 +58,8 @@
       <geometry>
         <box size="${chassis_length} ${chassis_width} ${chassis_height}"/>
       </geometry>
-      <material name="blue">
-        <color rgba="0 0 1 1"/>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
       </material>
     </visual>
 
@@ -79,7 +79,7 @@
   </link>
 
   <gazebo reference="base_link">
-    <material>Gazebo/Blue</material>
+    <material>Gazebo/Red</material>
   </gazebo>
 
   <!-- Wheel Macro: axle along +Y so DiffDrive +speed matches Gazebo & RViz -->
@@ -167,8 +167,8 @@
       <odom_topic>/odom</odom_topic>
       <tf_topic>/tf</tf_topic>
 
-      <frame_id>odom</frame_id>
-      <child_frame_id>base_footprint</child_frame_id>
+      <frame_id>my_robot/odom</frame_id>
+      <child_frame_id>my_robot/base_footprint</child_frame_id>
 
       <odom_publish_frequency>50</odom_publish_frequency>
 
