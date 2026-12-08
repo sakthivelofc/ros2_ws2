@@ -66,9 +66,11 @@ def _launch_setup(context, *args, **kwargs):
                     '-world', 'my_world',
                     '-name', 'my_robot',
                     '-topic', '/my_robot/robot_description',
-                    '-x', '-8.0',
+                    '-x', '0.0',
                     '-y', '0.0',
                     '-z', '0.01',
+                    
+                    
                 ],
             )
         ],
