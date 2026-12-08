@@ -1,0 +1,15 @@
+# Python
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Editor
+.vscode/
+*.swp
+*~
+
+# ROS / colcon leftovers inside packages
+*.log
+.colcon_install_layout
+AMENT_IGNORE
+COLCON_IGNORE
